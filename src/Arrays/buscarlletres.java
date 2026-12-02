@@ -7,15 +7,20 @@ public class buscarlletres {
         Scanner sc = new Scanner(System.in);
         sc.useLocale(Locale.ENGLISH);
 
-        int nombres = sc.nextInt();
-        int[] sequencia = new int[nombres];
+        String frase = sc.nextLine();
+        char letra = sc.next().charAt(0);
+        char[] frasechar = frase.toCharArray();
+        int frasecharint = frasechar.length;
         int i = 0;
+        int veces = 0;
 
-        while (i < nombres) {
-            sequencia[i] = sc.nextInt();
+        while (i < frasecharint) {
+            int frasecharval = frasechar[i];
+            if (frasecharval == letra) {
+                veces++;
+            }
             i++;
         }
-
-
+        System.out.println(veces);
     }
 }
